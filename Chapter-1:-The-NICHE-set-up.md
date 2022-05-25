@@ -9,5 +9,9 @@ The NICHE set-up is composed of 3 main components: the movement station, the ima
 
 * **DAQ PC**: the control and data acquisition system is implemented on a nearby LENOVO laptop controlled remotely via LAN. It runs a custom LabVIEW 2018 software which includes both the data acquisition and the motorized control routines.
 
+![NICHE setup](https://user-images.githubusercontent.com/71374057/170279020-3b9d8835-bbc7-4676-90f7-f4ca82138515.png)
+
 
 ### 2. **How to assemble 🔨 and connect**
+
+
