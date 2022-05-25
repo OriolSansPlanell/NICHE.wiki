@@ -11,6 +11,6 @@ The NICHE set-up is composed of 3 main components: the movement station, the ima
 
 ### 2. **How to assemble 🔨 and connect**
 
-![NICHE setup](https://user-images.githubusercontent.com/71374057/170279020-3b9d8835-bbc7-4676-90f7-f4ca82138515.png | width=100)
+![NICHE setup](https://user-images.githubusercontent.com/71374057/170279020-3b9d8835-bbc7-4676-90f7-f4ca82138515.png | width=10)
 
 
