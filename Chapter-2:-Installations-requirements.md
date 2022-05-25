@@ -1,4 +1,4 @@
-### Chapter2: Installations requirements
+Chapter2: Installations requirements
 
 The software needed to run the program are already installed on the DAQ PC together with all the VIs required. Both can be downloaded free of charge from the sites of the parent companies
 1. [LabVIEW 2018 SP1 pro](https://www.ni.com/it-it/support/downloads/software-products/download.labview.html#306368) 
