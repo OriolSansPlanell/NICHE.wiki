@@ -6,6 +6,6 @@ The 2 software needed to run the program are already installed on the DAQ PC. Bo
 * [PI software](https://www.pionline.it/it/prodotti/software-per-il-motion-control/programmazione/) and VIs
 * [ASI software suite](https://astronomy-imaging-camera.com/software-drivers)
 
-Note: the VIs for the control of the ZWO camera are custum-made by the author of this guide O. Planell
+Note: the VIs for the control of the ZWO camera are custom-made by the author of this guide O. Sans Planell
 
 2. [Arduino IDE 1.8.19](https://www.arduino.cc/en/software)
