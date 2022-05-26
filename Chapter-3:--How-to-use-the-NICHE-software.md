@@ -7,7 +7,7 @@ The software is designed in a monkey-friendly way. The main screen shows 6 grey 
 
 3. TOMO: The tomography is automated coordinating both the camera and the PI rotary stage. The number of projections is set at the "Tomo setting" red window at the top-right of the screen. It is possible to set the starting angle (in degrees). The exposure time for each projection is set by the Camera program, in the Exposure Time (s) control variable. The files are saved consecutively following the same procedure as in point 2. The "Tomo clock" follows a countdown in minutes for the ending of the tomography.
 
-4. Focusing Script: DO. NOT. TOUCH. THAT.
+4. Focusing Script: DO. NOT. TOUCH. THAT.(*)
 
 5. Set Iteration Number: It ... wait for it ... sets the iteration number. It reads the "Set photo number" in the "name setting" dark blue window and stores it.
 
@@ -17,3 +17,5 @@ The system in set on 4 different windows, all accessible from the buttons placed
 1. PI: The PI program is in charge of controlling the rotary stage. In this window it is important to first set the S/N number of the controller of the device. On the current version it is set to default to the Mercury controller used for the NICHE experiment. Unless the monkey operator changes the Mercury driver, this number shall not be touched. Overall the interface settings are not to be meddled with, while the dark blue panel allows the user to manually rotate the PI through the "move" command. The "positions values" control sets the target position for the PI. At the first start up, the motor will automatically look for its reference 0 position. The green box reads the current position the motor is at.
 
 2. Arduino: The Arduino interface controls the 3 motors. Vertical, focus and horizontal respectively. 
+
+(*) Upon pressing the button one of 3 things may have happened: a) Nothing (you lucky duck!), b) the focusing motor may have randomly moved and now the lens is deep inside the camera (not in a nice way), c) lights go out, you can hear thunder in the distance, cold sweat runs down your neck, you start seeing shadows moving around you. They can and will harm you. Run. 
