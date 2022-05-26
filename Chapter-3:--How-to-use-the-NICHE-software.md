@@ -31,7 +31,8 @@ The central panel shows the histogram of the image projected on the right. The i
 
 4. Logbook writer: Under development.
 
-The **STOP** button will stop each sub-program following a safety routine.
+The **STOP** button will stop each sub-program following a safety routine. (*2)
 
 
 (*) Upon pressing the button one of 3 things may have happened: a) Nothing (you lucky duck!), b) the focusing motor may have randomly moved and now the lens is deep inside the camera (not in a nice way), c) lights go out, you can hear thunder in the distance, cold sweat runs down your neck, you start seeing shadows moving around you. They can and will harm you. Run. 
+(*2) Do not, under no circumstances, stop a program individually. There is no scenario in which this can be necessary. If the monkey user needs to choose between all life on Earth and stopping a single program, Earth will recover, let the program be.
