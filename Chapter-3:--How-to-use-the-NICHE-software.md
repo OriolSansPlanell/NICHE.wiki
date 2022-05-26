@@ -12,3 +12,8 @@ The software is designed in a monkey-friendly way. The main screen shows 6 grey 
 5. Set Iteration Number: It ... wait for it ... sets the iteration number. It reads the "Set photo number" in the "name setting" dark blue window and stores it.
 
 6. Manual Save: Registers on the Logbook file the current status of all the hardware present in the system.
+
+The system in set on 4 different windows, all accessible from the buttons placed at the centre-left of the screen, on top of the Tomo clock. The 4 windows are divied as follows: 
+1. PI: The PI program is in charge of controlling the rotary stage. In this window it is important to first set the S/N number of the controller of the device. On the current version it is set to default to the Mercury controller used for the NICHE experiment. Unless the monkey operator changes the Mercury driver, this number shall not be touched. Overall the interface settings are not to be meddled with, while the dark blue panel allows the user to manually rotate the PI through the "move" command. The "positions values" control sets the target position for the PI. At the first start up, the motor will automatically look for its reference 0 position. The green box reads the current position the motor is at.
+
+2. Arduino: The Arduino interface controls the 3 motors. Vertical, focus and horizontal respectively. 
