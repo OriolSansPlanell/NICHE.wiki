@@ -23,6 +23,13 @@ The system in set on 4 different windows, all accessible from the buttons placed
 The system can handle the positions of the motors by itself, but certain conditions can require the user to manually determine the coordinates where the motors are present. The "Manual position (mm)" control at the lower right is used to manually input the 3 coordinates where the system is at. Once the number are set, the Arduino will register them through the command "set current values". The v(rps) sets the rotation speed of the motors and it is properly calibrated for the best efficiency and smoothness of movement. It is best to leave the value alone, set at 3.
 
 3. **Camera**: The camera is the key point of the program. Through the dark blue window on the top left it is possible to manually command it and check the current camera status. There are several commands:
->  * 
+>  * Take a SNAP: It takes a SNAP with the name set on the "File name" control below the "Exposure Time" control.
+> * Update Values: It sends the value of the Exposure Time (s) to the camera to set the time of exposure for the radiographies. The feedback is sent in microseconds and shown in the green square.
+> * Change Cooler Status: It turns on and off the cooler and the anti-dew heater of the camera. The target temperature is roughly 10ºC, and the camera will send a feedback regarding the Cooling power in percentage.
+
+The central panel shows the histogram of the image projected on the right. The image shown will be autoscaled in a nearby future. The progress bar below the image shows the progress of the acquisition of the image.
+
+4. Logbook writer: Under development.
+
 
 (*) Upon pressing the button one of 3 things may have happened: a) Nothing (you lucky duck!), b) the focusing motor may have randomly moved and now the lens is deep inside the camera (not in a nice way), c) lights go out, you can hear thunder in the distance, cold sweat runs down your neck, you start seeing shadows moving around you. They can and will harm you. Run. 
