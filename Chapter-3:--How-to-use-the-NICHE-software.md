@@ -18,7 +18,11 @@ The system in set on 4 different windows, all accessible from the buttons placed
 
 2. **Arduino**: The Arduino interface controls the 3 motors. Vertical, focus and horizontal respectively. The dark blue panel, as detailed before, contains the commands of the rourtine. Only one axis will move at a time and can be set in this panel. There are two ways to move the motors, absolute and relative. 
 > * Through the Absolute Coordinates, the motor will move to a precise position.  
-> * With the "Move of (mm)" control the user can set the distance a given motor shall move of. 
-The sign in the control will set the direction. The "Manual position (mm)" control at the lower right is used to manually input the 3 coordinates where the system is at. Once the number are set, the Arduino will register them through the command "set current values".
+> * With the "Move of (mm)" control the user can set the distance a given motor shall move of. The sign in the control will set the direction. 
+
+The system can handle the positions of the motors by itself, but certain conditions can require the user to manually determine the coordinates where the motors are present. The "Manual position (mm)" control at the lower right is used to manually input the 3 coordinates where the system is at. Once the number are set, the Arduino will register them through the command "set current values". The v(rps) sets the rotation speed of the motors and it is properly calibrated for the best efficiency and smoothness of movement. It is best to leave the value alone, set at 3.
+
+3. **Camera**: The camera is the key point of the program. Through the dark blue window on the top left it is possible to manually command it and check the current camera status. There are several commands:
+>  * 
 
 (*) Upon pressing the button one of 3 things may have happened: a) Nothing (you lucky duck!), b) the focusing motor may have randomly moved and now the lens is deep inside the camera (not in a nice way), c) lights go out, you can hear thunder in the distance, cold sweat runs down your neck, you start seeing shadows moving around you. They can and will harm you. Run. 
